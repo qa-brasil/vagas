@@ -11,6 +11,8 @@
  </b>
 </p>
 
+Você também pode [pesquisar e filtrar as vagas da QA Brasil no openings.dev](https://openings.dev/communities/qa-brasil/vagas). Cada resultado continua levando à issue original neste repositório.
+
 ## Como receber atualizações de novas vagas
 
 Basta clicar em **Watch** e, em seguida, clicar em **Watching**, como o gif exemplifica abaixo.
